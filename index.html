@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cronograma de Baile 2027 · Cuadrilla San Juan I Lealtad · Negritos de Huánuco</title>
+  <meta name="description" content="Cronograma oficial de baile de los Negritos de Huánuco - Cuadrilla San Juan I Lealtad del Barrio de San Juan Cuchillo. Del 07 al 10 de enero del 2027." />
+  <link rel="icon" type="image/jpeg" href="assets/escudo_san_juan.jpeg" />
+
+  <!-- Tipografía ceremonial y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="styles/variables.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <div class="festive-ribbon" aria-hidden="true"></div>
+
+  <!-- Navegación superior -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio - Cuadrilla San Juan I Lealtad">
+        <img src="assets/escudo_san_juan.jpeg" alt="Escudo de la Cuadrilla San Juan I Lealtad" class="brand-crest" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-title" id="brandTitle">San Juan I Lealtad</span>
+          <span class="brand-subtitle" id="brandSubtitle">Negritos de Huánuco · 2027</span>
+        </span>
+      </a>
+
+      <!--<nav class="nav-links" aria-label="Navegación principal">
+        <a href="#cronograma">Cronograma</a>
+        <a href="#ubicaciones">Ubicaciones</a>
+        <a href="#barrio">Barrio San Juan Cuchillo</a>
+        <a href="#galeria">Galería</a>
+      </nav>-->
+
+      <div class="nav-actions">
+        <button type="button" class="btn-pill" id="btnShare" title="Compartir cronograma">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Compartir</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Banner con fondo_san_juan.jpeg y Escudo en medallón dorado -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div class="hero-banner-wrap" data-lightbox-src="assets/fondo_san_juan.jpeg" data-lightbox-caption="Afiche oficial 07–10 Ene 2027 · Cofradía de Negritos San Juan I Lealtad del Barrio de San Juan Cuchillo" role="button" tabindex="0" aria-label="Ampliar afiche oficial 2027">
+            <img src="assets/fondo_san_juan.jpeg" alt="Cofradía de Negritos San Juan I Lealtad del barrio de San Juan Cuchillo · 07 al 10 de enero 2027" width="1384" height="704" fetchpriority="high" />
+            <span class="hero-zoom-hint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              Ver afiche
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-identity">
+          <div class="crest-medallion" data-lightbox-src="assets/escudo_san_juan.jpeg" data-lightbox-caption="Escudo oficial bordado · Cuadrilla San Juan I Lealtad" role="button" tabindex="0" aria-label="Ampliar escudo oficial de la Cuadrilla San Juan I Lealtad">
+            <img src="assets/escudo_san_juan.jpeg" alt="Escudo bordado de la Cuadrilla San Juan I Lealtad" width="1512" height="1511" />
+          </div>
+
+          <p class="hero-kicker" id="heroKicker">Cofradía de Negritos de Huánuco · Programa Oficial</p>
+          <h1 class="hero-title" id="heroTitle">Cuadrilla San Juan I Lealtad</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Cronograma de baile en honor al Niño Jesús · Barrio de San Juan Cuchillo, Huánuco
+          </p>
+
+          <div class="hero-meta-row">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span id="heroDates">07 al 10 de enero del 2027</span>
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span id="heroNeighborhood">Barrio San Juan Cuchillo · Huánuco</span>
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+              <span id="heroDaysCount">4 Días de Tradición y Fe</span>
+            </span>
+          </div>
+
+          <!-- Cuenta regresiva dinámica -->
+          <div class="countdown-bar" aria-live="polite">
+            <span class="countdown-label" id="countdownLabel">Cuenta regresiva para el inicio de la Víspera</span>
+            <div class="countdown-grid" id="countdownGrid">
+              <div class="countdown-unit">
+                <span class="countdown-num" id="cdDays">--</span>
+                <span class="countdown-txt">Días</span>
+              </div>
+              <div class="countdown-unit">
+                <span class="countdown-num" id="cdHours">--</span>
+                <span class="countdown-txt">Horas</span>
+              </div>
+              <div class="countdown-unit">
+                <span class="countdown-num" id="cdMins">--</span>
+                <span class="countdown-txt">Minutos</span>
+              </div>
+              <div class="countdown-unit">
+                <span class="countdown-num" id="cdSecs">--</span>
+                <span class="countdown-txt">Segundos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guirnalda decorativa de banderines del Barrio San Juan Cuchillo -->
+    <div class="pennant-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 44" preserveAspectRatio="none">
+        <path d="M0,4 Q600,32 1200,4" fill="none" stroke="rgba(245,204,92,0.5)" stroke-width="1.5" />
+        <g id="pennantsGroup"></g>
+      </svg>
+    </div>
+
+    <!-- Sección principal del Cronograma -->
+    <section id="cronograma" class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">Actividades por Día · Enero 2027</p>
+          <h2 class="section-title">Cronograma de Baile</h2>
+        </div>
+
+        <div class="schedule-controls">
+          <div class="view-toggle" role="group" aria-label="Modo de visualización del cronograma">
+            <button type="button" class="view-toggle-btn" id="btnViewSingle" aria-pressed="true">Por día</button>
+            <button type="button" class="view-toggle-btn" id="btnViewAll" aria-pressed="false">Ver los 4 días</button>
+          </div>
+
+          <div class="export-actions" aria-label="Exportar cronograma en imagen">
+            <button type="button" class="btn-export" id="btnExportDay" title="Exportar imagen PNG del día seleccionado">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+              <span id="btnExportDayLabel">Exportar día (PNG)</span>
+            </button>
+            <button type="button" class="btn-export-secondary" id="btnExportAll" title="Exportar imagen PNG con los 4 días del cronograma">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span id="btnExportAllLabel">Exportar 4 días (PNG)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Selector interactivo de días -->
+      <div class="day-tabs" id="dayTabs" role="tablist" aria-label="Seleccionar día del cronograma"></div>
+
+      <!-- Contenido del cronograma + columna lateral del Barrio -->
+      <div class="schedule-layout">
+        <div id="scheduleContainer" aria-live="polite">
+          <div class="status-card">Cargando cronograma oficial...</div>
+        </div>
+
+        <aside class="sidebar-stack">
+          <!-- Afiche ilustrado del Barrio San Juan Cuchillo -->
+          <article id="barrio" class="poster-card">
+            <div class="poster-media" data-lightbox-src="assets/fondo2_san_juan.jpeg" data-lightbox-caption="Recorrido festivo por el Barrio San Juan Cuchillo · Cuadrilla San Juan I Lealtad" role="button" tabindex="0" aria-label="Ampliar ilustración del Barrio San Juan Cuchillo">
+              <img src="assets/fondo2_san_juan.jpeg" alt="Ilustración festiva del Barrio San Juan Cuchillo con la cuadrilla de Negritos de Huánuco y el Niño Jesús" width="864" height="1152" loading="lazy" />
+            </div>
+            <div class="poster-caption">
+              <h3>Barrio San Juan Cuchillo</h3>
+              <p>
+                Calles engalanadas con banderines, vecinos en los balcones y el paso firme de los
+                Negritos de Huánuco rindiendo honor al Niño Jesús con fe, hermandad y lealtad.
+              </p>
+            </div>
+          </article>
+
+          <!-- Puntos de referencia / Ubicaciones (cargadas desde data/cronograma.json) -->
+          <section id="ubicaciones" class="locations-card" aria-label="Ubicaciones principales">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Ubicaciones Principales
+            </h3>
+            <div id="locationsList"></div>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Galería visual de la Cuadrilla -->
+    <section id="galeria" class="container gallery-section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">Identidad y Tradición</p>
+          <h2 class="section-title">Símbolos de la Cuadrilla</h2>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card" data-lightbox-src="assets/fondo_san_juan.jpeg" data-lightbox-caption="Afiche oficial 07–10 Ene 2027 · San Juan I Lealtad" role="button" tabindex="0">
+          <div class="gallery-thumb">
+            <img src="assets/fondo_san_juan.jpeg" alt="Afiche oficial de la Cofradía de Negritos San Juan I Lealtad 2027" width="1384" height="704" loading="lazy" />
+          </div>
+          <figcaption class="gallery-meta">
+            <div>
+              <strong>Afiche Oficial 2027</strong>
+              <span>07 al 10 de enero · Cofradía de Negritos</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-lightbox-src="assets/escudo_san_juan.jpeg" data-lightbox-caption="Escudo oficial bordado · Cuadrilla San Juan I Lealtad" role="button" tabindex="0">
+          <div class="gallery-thumb">
+            <img src="assets/escudo_san_juan.jpeg" alt="Escudo bordado de la Cuadrilla San Juan I Lealtad" width="1512" height="1511" loading="lazy" />
+          </div>
+          <figcaption class="gallery-meta">
+            <div>
+              <strong>Escudo Institucional</strong>
+              <span>Cuadrilla San Juan I Lealtad</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-lightbox-src="assets/fondo2_san_juan.jpeg" data-lightbox-caption="Barrio San Juan Cuchillo · Recorrido tradicional de los Negritos de Huánuco" role="button" tabindex="0">
+          <div class="gallery-thumb">
+            <img src="assets/fondo2_san_juan.jpeg" alt="Recorrido festivo por el Barrio San Juan Cuchillo" width="864" height="1152" loading="lazy" />
+          </div>
+          <figcaption class="gallery-meta">
+            <div>
+              <strong>Barrio San Juan Cuchillo</strong>
+              <span>Fiesta, banda y tradición en nuestras calles</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="assets/escudo_san_juan.jpeg" alt="Escudo San Juan I Lealtad" class="footer-crest" width="72" height="72" loading="lazy" />
+      <p class="footer-title" id="footerTitle">Cuadrilla San Juan I Lealtad</p>
+      <p class="footer-desc">
+        Danza de los Negritos de Huánuco · Barrio de San Juan Cuchillo.<br />
+        <span id="footerGratitude">Agradecimiento especial a todos los mayordomos e integrantes de la cuadrilla por hacer posible nuestra festividad 2027.</span>
+      </p>
+      <p class="footer-copy" id="footerCopy">Cronograma Oficial · 07 al 10 de enero del 2027 · Huánuco, Perú</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast flotante -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts modulares -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

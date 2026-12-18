@@ -1,0 +1,472 @@
+/* Franja superior festiva (colores del bordado y banderines) */
+.festive-ribbon {
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #c82333 0%,
+    #f5cc5c 20%,
+    #16803c 40%,
+    #1e88d6 60%,
+    #f5cc5c 80%,
+    #c82333 100%
+  );
+}
+
+/* Barra de navegación fija */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(7, 16, 34, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-gold);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 68px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.brand-crest {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-bright);
+  box-shadow: 0 0 14px rgba(245, 204, 92, 0.35);
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-bright);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-subtitle {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-warm);
+}
+
+.nav-links a {
+  position: relative;
+  padding-block: 0.3rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gold-bright);
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--gold-bright);
+}
+
+.nav-links a:hover::after,
+.nav-links a:focus-visible::after {
+  width: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Hero Ceremonial */
+.hero {
+  padding: 1.75rem 0 2.75rem;
+  position: relative;
+}
+
+.hero-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 6px;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 204, 92, 0.85),
+    rgba(200, 35, 51, 0.55),
+    rgba(30, 136, 214, 0.65),
+    rgba(245, 204, 92, 0.85)
+  );
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(30, 136, 214, 0.18);
+}
+
+.hero-banner-wrap {
+  position: relative;
+  border-radius: calc(var(--radius-lg) - 4px);
+  overflow: hidden;
+  background: #0d223f;
+  aspect-ratio: 1384 / 704;
+  cursor: zoom-in;
+}
+
+.hero-banner-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.hero-banner-wrap:hover img {
+  transform: scale(1.018);
+}
+
+.hero-zoom-hint {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(7, 16, 34, 0.72);
+  border: 1px solid rgba(245, 204, 92, 0.45);
+  color: var(--text-ivory);
+  font-size: 0.74rem;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+/* Bloque de identidad bajo el banner con el Escudo sobrepuesto */
+.hero-identity {
+  position: relative;
+  margin-top: -52px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.crest-medallion {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(145deg, #ffe285, #b87e14, #f5cc5c);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.7), 0 0 28px rgba(245, 204, 92, 0.32);
+  cursor: zoom-in;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.crest-medallion:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.75), 0 0 38px rgba(245, 204, 92, 0.5);
+}
+
+.crest-medallion img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--bg-velvet);
+}
+
+.hero-kicker {
+  margin-top: 1.05rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.34rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(245, 204, 92, 0.11);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-bright);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  margin-top: 0.8rem;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(1.65rem, 4vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #fff9e6 0%, #f5cc5c 68%, #c98f1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-wrap: balance;
+}
+
+.hero-subtitle {
+  margin-top: 0.5rem;
+  font-size: clamp(0.95rem, 1.8vw, 1.12rem);
+  color: var(--text-warm);
+  max-width: 680px;
+}
+
+.hero-meta-row {
+  margin-top: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* Guirnalda decorativa de banderines SVG */
+.pennant-divider {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  margin: 0.25rem 0 2rem;
+  opacity: 0.88;
+}
+
+.pennant-divider svg {
+  width: 100%;
+  height: 36px;
+  display: block;
+}
+
+/* Encabezados de sección */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-bottom: 0.35rem;
+}
+
+.section-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+  font-weight: 700;
+  color: var(--text-ivory);
+  line-height: 1.2;
+}
+
+/* Layout principal del cronograma + panel lateral del barrio */
+.schedule-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.sidebar-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Galería visual de la Cuadrilla */
+.gallery-section {
+  padding: 3.5rem 0 3rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 2rem;
+  padding: 2.75rem 0 3rem;
+  background: linear-gradient(180deg, rgba(11, 23, 48, 0.65), rgba(5, 11, 24, 0.98));
+  border-top: 1px solid var(--border-gold);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.95rem;
+}
+
+.footer-crest {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-bright);
+  box-shadow: 0 0 24px rgba(245, 204, 92, 0.25);
+}
+
+.footer-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.footer-desc {
+  max-width: 560px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.footer-copy {
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  color: rgba(166, 183, 212, 0.72);
+}
+
+/* Responsive Desktop */
+@media (min-width: 640px) {
+  .mayordomos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .crest-medallion {
+    width: 132px;
+    height: 132px;
+  }
+
+  .hero-identity {
+    margin-top: -64px;
+  }
+
+  .day-tabs {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .schedule-layout {
+    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
+    gap: 2.2rem;
+  }
+
+  .sidebar-stack {
+    position: sticky;
+    top: 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Estilos de impresión */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  .site-nav,
+  .countdown-bar,
+  .schedule-controls,
+  .btn-export-day,
+  .view-toggle,
+  .day-tabs,
+  .hero-zoom-hint,
+  .maps-link,
+  .btn-mini,
+  .gallery-section,
+  .lightbox,
+  .toast {
+    display: none !important;
+  }
+
+  .hero-frame,
+  .day-header-card,
+  .activity-card,
+  .mayordomo-box,
+  .poster-card,
+  .locations-card {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+
+  .hero-title,
+  .section-title,
+  .day-main-title,
+  .activity-title,
+  .mayordomo-role,
+  .mayordomo-detail,
+  .activity-location,
+  .footer-title {
+    color: #111827 !important;
+    background: none !important;
+    -webkit-text-fill-color: #111827 !important;
+  }
+
+  .schedule-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .day-panel {
+    break-inside: avoid;
+  }
+}

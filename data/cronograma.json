@@ -1,0 +1,261 @@
+{
+  "evento": {
+    "cuadrilla": "Cuadrilla San Juan I Lealtad",
+    "cuadrillaCorta": "San Juan I Lealtad",
+    "danza": "Negritos de Huánuco",
+    "cofradia": "Cofradía de Negritos de Huánuco · Programa Oficial",
+    "subtitulo": "Cronograma de baile en honor al Niño Jesús · Barrio de San Juan Cuchillo, Huánuco",
+    "barrio": "Barrio San Juan Cuchillo · Huánuco",
+    "anio": "2027",
+    "rangoFechas": "07 al 10 de enero del 2027",
+    "inicioISO": "2027-01-07T07:00:00-05:00",
+    "finISO": "2027-01-10T23:59:59-05:00",
+    "agradecimiento": "Agradecimiento especial a todos los mayordomos e integrantes de la cuadrilla por hacer posible nuestra festividad 2027."
+  },
+  "ubicaciones": [
+    {
+      "nombre": "Jr. Leoncio Prado 246 - Huánuco",
+      "descripcion": "Desayuno, presentación en la casa de los mayordomos y Misa de Honor al Niño Jesús en la capilla Comboni (07:00 AM – 09:00 AM).",
+      "textoCopiar": "Jr. Leoncio Prado 246 - Huánuco"
+    },
+    {
+      "nombre": "Jirón Seichi Izumi cuadra 2",
+      "descripcion": "Almuerzo en la casa de los mayordomos, visita al barrio de San Juan Cuchillo y cena con la tradicional locreada (12:30 PM – 07:00 PM).",
+      "textoCopiar": "Jirón Seichi Izumi cuadra 2 - Huánuco"
+    }
+  ],
+  "dias": [
+    {
+      "id": "dia-07",
+      "diaSemana": "Jueves",
+      "fechaCorta": "07 Ene",
+      "fechaCompleta": "07 de enero 2027",
+      "etiqueta": "Día 1",
+      "titulo": "Víspera",
+      "mayordomos": {
+        "comidasTitulo": "Desayuno, Almuerzo y Cena.",
+        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "bandaTitulo": "Banda.",
+        "bandaDetalle": "Todos los Integrantes"
+      },
+      "actividades": [
+        {
+          "hora": "07:00 AM.",
+          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Desayuno"
+        },
+        {
+          "hora": "08:30 AM.",
+          "actividad": "Presentación en la casa de los mayordomos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "09:00 AM.",
+          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "devocion",
+          "etiquetaCategoria": "Misa de Honor"
+        },
+        {
+          "hora": "12:30 PM.",
+          "actividad": "Almuerzo en la casa de los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Almuerzo"
+        },
+        {
+          "hora": "03:00 PM.",
+          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Recorrido"
+        },
+        {
+          "hora": "07:00 PM.",
+          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Cena · Locreada"
+        }
+      ]
+    },
+    {
+      "id": "dia-08",
+      "diaSemana": "Viernes",
+      "fechaCorta": "08 Ene",
+      "fechaCompleta": "08 de enero 2027",
+      "etiqueta": "Día 2",
+      "titulo": "Primer Día de Baile",
+      "mayordomos": {
+        "comidasTitulo": "Desayuno, Almuerzo y Cena.",
+        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "bandaTitulo": "Banda.",
+        "bandaDetalle": "Todos los Integrantes"
+      },
+      "actividades": [
+        {
+          "hora": "07:00 AM.",
+          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Desayuno"
+        },
+        {
+          "hora": "08:30 AM.",
+          "actividad": "Presentación en la casa de los mayordomos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "09:00 AM.",
+          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "devocion",
+          "etiquetaCategoria": "Misa de Honor"
+        },
+        {
+          "hora": "12:30 PM.",
+          "actividad": "Almuerzo en la casa de los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Almuerzo"
+        },
+        {
+          "hora": "03:00 PM.",
+          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Recorrido"
+        },
+        {
+          "hora": "07:00 PM.",
+          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Cena · Locreada"
+        }
+      ]
+    },
+    {
+      "id": "dia-09",
+      "diaSemana": "Sábado",
+      "fechaCorta": "09 Ene",
+      "fechaCompleta": "09 de enero 2027",
+      "etiqueta": "Día 3",
+      "titulo": "Segundo Día de Baile",
+      "mayordomos": {
+        "comidasTitulo": "Desayuno, Almuerzo y Cena.",
+        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "bandaTitulo": "Banda.",
+        "bandaDetalle": "Todos los Integrantes"
+      },
+      "actividades": [
+        {
+          "hora": "07:00 AM.",
+          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Desayuno"
+        },
+        {
+          "hora": "08:30 AM.",
+          "actividad": "Presentación en la casa de los mayordomos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "09:00 AM.",
+          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "devocion",
+          "etiquetaCategoria": "Misa de Honor"
+        },
+        {
+          "hora": "12:30 PM.",
+          "actividad": "Almuerzo en la casa de los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Almuerzo"
+        },
+        {
+          "hora": "03:00 PM.",
+          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Recorrido"
+        },
+        {
+          "hora": "07:00 PM.",
+          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Cena · Locreada"
+        }
+      ]
+    },
+    {
+      "id": "dia-10",
+      "diaSemana": "Domingo",
+      "fechaCorta": "10 Ene",
+      "fechaCompleta": "10 de enero 2027",
+      "etiqueta": "Día 4",
+      "titulo": "Gran Despedida",
+      "mayordomos": {
+        "comidasTitulo": "Desayuno, Almuerzo y Cena.",
+        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "bandaTitulo": "Banda.",
+        "bandaDetalle": "Todos los Integrantes"
+      },
+      "actividades": [
+        {
+          "hora": "07:00 AM.",
+          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Desayuno"
+        },
+        {
+          "hora": "08:30 AM.",
+          "actividad": "Presentación en la casa de los mayordomos",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "09:00 AM.",
+          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
+          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "categoria": "devocion",
+          "etiquetaCategoria": "Misa de Honor"
+        },
+        {
+          "hora": "12:30 PM.",
+          "actividad": "Almuerzo en la casa de los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Almuerzo"
+        },
+        {
+          "hora": "03:00 PM.",
+          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Recorrido"
+        },
+        {
+          "hora": "07:00 PM.",
+          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "categoria": "gastronomia",
+          "etiquetaCategoria": "Cena · Locreada"
+        }
+      ]
+    }
+  ]
+}
