@@ -92,50 +92,57 @@
       "titulo": "Primer Día de Baile",
       "mayordomos": {
         "comidasTitulo": "Desayuno, Almuerzo y Cena.",
-        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "comidasDetalle": "Ofrecida por la familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Todos los Integrantes"
+        "bandaDetalle": "Mayordomos familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos."
       },
       "actividades": [
         {
-          "hora": "07:00 AM.",
-          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "08:00 AM.",
+          "actividad": "Desayuno ofrecido por los mayordomos.",
+          "lugar": "Urbanización Leoncio Prado Mz F, Lote 3 - Amarilis",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Desayuno"
         },
         {
-          "hora": "08:30 AM.",
-          "actividad": "Presentación en la casa de los mayordomos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "09:00 AM.",
+          "actividad": "Presentación en la casa de los mayordomos.",
+          "lugar": "Urbanización Leoncio Prado Mz F, Lote 3 - Amarilis",
           "categoria": "protocolo",
           "etiquetaCategoria": "Presentación"
         },
         {
-          "hora": "09:00 AM.",
-          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "10:00 AM.",
+          "actividad": "Misa de Honor al niño Jesús en la capilla Virgen del Carmen.",
+          "lugar": "Iglesia Virgen del Carmen - Amarilis",
           "categoria": "devocion",
           "etiquetaCategoria": "Misa de Honor"
         },
         {
-          "hora": "12:30 PM.",
-          "actividad": "Almuerzo en la casa de los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "hora": "11:00 AM.",
+          "actividad": "Presentación en la capilla Virgen del Carmen.",
+          "lugar": "Iglesia Virgen del Carmen - Amarilis",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "02:00 PM.",
+          "actividad": "Almuerzo en Retaurant Los Cantaros ofrecida por lo mayordomos.",
+          "lugar": "Los Cantaros de M&M - Amarilis",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Almuerzo"
         },
         {
-          "hora": "03:00 PM.",
-          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
-          "categoria": "recorrido",
-          "etiquetaCategoria": "Recorrido"
+          "hora": "04:00 PM.",
+          "actividad": "Presentación en Retaurant Los Cantaros.",
+          "lugar": "Los Cantaros de M&M - Amarilis",
+          "categoria": "protocolo",
+          "etiquetaCategoria": "Presentación"
         },
         {
-          "hora": "07:00 PM.",
+          "hora": "08:00 PM.",
           "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "lugar": "Los Cantaros de M&M - Amarilis",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Cena · Locreada"
         }
