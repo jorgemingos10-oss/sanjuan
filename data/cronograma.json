@@ -108,7 +108,7 @@
           "hora": "09:00 AM.",
           "actividad": "Presentación en la casa de los mayordomos.",
           "lugar": "Urbanización Leoncio Prado Mz F, Lote 3 - Amarilis",
-          "categoria": "protocolo",
+          "categoria": "recorrido",
           "etiquetaCategoria": "Presentación"
         },
         {
@@ -122,8 +122,15 @@
           "hora": "11:00 AM.",
           "actividad": "Presentación en la capilla Virgen del Carmen.",
           "lugar": "Iglesia Virgen del Carmen - Amarilis",
-          "categoria": "protocolo",
+          "categoria": "recorrido",
           "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "11:30 AM.",
+          "actividad": "Visita al RESTOBAR el Rincon del Negro - ofrecida por el Sr. Carlos Morán y esposa Tilsa Tapia.",
+          "lugar": "Urbanización los portales Mz F, Lote 5 - Amarilis",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Visita"
         },
         {
           "hora": "02:00 PM.",
@@ -136,7 +143,7 @@
           "hora": "04:00 PM.",
           "actividad": "Presentación en Retaurant Los Cantaros.",
           "lugar": "Los Cantaros de M&M - Amarilis",
-          "categoria": "protocolo",
+          "categoria": "recorrido",
           "etiquetaCategoria": "Presentación"
         },
         {

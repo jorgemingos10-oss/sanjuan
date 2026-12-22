@@ -39,6 +39,12 @@
       </nav>-->
 
       <div class="nav-actions">
+        <button type="button" class="btn-pill music-pill" id="btnMusicHeader" title="Reproducir música tradicional" aria-pressed="false">
+          <span class="music-eq" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span id="btnMusicHeaderLabel">Música</span>
+        </button>
         <button type="button" class="btn-pill" id="btnShare" title="Compartir cronograma">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="18" cy="5" r="3"></circle>
@@ -156,6 +162,7 @@
             <button type="button" class="view-toggle-btn" id="btnViewAll" aria-pressed="false">Ver los 4 días</button>
           </div>
 
+          <!--
           <div class="export-actions" aria-label="Exportar cronograma en imagen">
             <button type="button" class="btn-export" id="btnExportDay" title="Exportar imagen PNG del día seleccionado">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -174,6 +181,7 @@
               <span id="btnExportAllLabel">Exportar 4 días (PNG)</span>
             </button>
           </div>
+          -->
         </div>
       </div>
 
@@ -201,7 +209,7 @@
             </div>
           </article>
 
-          <!-- Puntos de referencia / Ubicaciones (cargadas desde data/cronograma.json) -->
+          <!-- Puntos de referencia / Ubicaciones (comentado por solicitud)
           <section id="ubicaciones" class="locations-card" aria-label="Ubicaciones principales">
             <h3>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -212,6 +220,7 @@
             </h3>
             <div id="locationsList"></div>
           </section>
+          -->
         </aside>
       </div>
     </section>
@@ -286,6 +295,51 @@
       <p class="lightbox-caption" id="lightboxCaption"></p>
     </div>
   </div>
+
+  <!-- Reproductor flotante de música tradicional -->
+  <audio id="bgMusic" src="assets/musica_danza_negritos.mp3" autoplay loop preload="auto"></audio>
+
+  <aside class="music-player" id="musicPlayer" aria-label="Reproductor de música tradicional">
+    <button type="button" class="music-play-btn" id="btnMusicPlay" aria-label="Reproducir música de los Negritos de Huánuco" aria-pressed="false">
+      <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <polygon points="7 4 20 12 7 20 7 4"></polygon>
+      </svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+      </svg>
+    </button>
+
+    <div class="music-body">
+      <div class="music-meta">
+        <span class="music-title">Danza de los Negritos</span>
+        <span class="music-time" id="musicTime">0:00 / 0:00</span>
+      </div>
+      <div class="music-progress" id="musicProgress" role="slider" tabindex="0" aria-label="Progreso de la música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="music-progress-fill" id="musicProgressFill"></div>
+      </div>
+    </div>
+
+    <div class="music-extra-controls">
+      <button type="button" class="music-icon-btn" id="btnMusicMute" title="Silenciar / activar sonido" aria-label="Silenciar sonido" aria-pressed="false">
+        <svg class="icon-vol-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg class="icon-vol-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+      </button>
+      <button type="button" class="music-icon-btn" id="btnMusicCollapse" title="Minimizar reproductor" aria-label="Minimizar reproductor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+        </svg>
+      </button>
+    </div>
+  </aside>
 
   <!-- Toast flotante -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
