@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación al 1er día de Baile · Cuadrilla San Juan I Lealtad</title>
+  <meta name="description" content="Invitación oficial al 1er día de Baile de la Cuadrilla San Juan I Lealtad - Negritos de Huánuco. Viernes 08 de enero del 2027." />
+  <link rel="icon" type="image/jpeg" href="../assets/escudo_san_juan.jpeg" />
+
+  <!-- Tipografía ceremonial y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/layout.css" />
+  <link rel="stylesheet" href="../styles/components.css" />
+  <link rel="stylesheet" href="../styles/invitacion.css" />
+</head>
+<body class="invite-cover-page">
+  <div class="festive-ribbon" aria-hidden="true"></div>
+
+  <main class="invite-stage">
+    <section class="invite-card" aria-labelledby="inviteTitle">
+      <h1 class="invite-title" id="inviteTitle">Invitación Especial al 1er día de Baile</h1>
+      <p class="page1-intro h1">Viernes 08 de enero 2027</p>
+
+      <!-- Logo oficial de la cuadrilla -->
+      <!--<div class="invite-logo-frame">
+        <div class="invite-logo-inner">
+          <img
+            src="../assets/logo_san_juan.jpeg"
+            alt="Logo oficial de la Cuadrilla San Juan 1 Lealtad"
+            width="832"
+            height="1248"
+            fetchpriority="high"
+          />
+        </div>
+      </div>-->
+
+      <!-- Carta de invitación interactiva que dirige a sanjuan/invitacion/page1 -->
+      <a href="page1/" class="envelope-link" id="openInvitationLink" aria-label="Click para ver la invitación al 1er día de Baile">
+        <div class="envelope-box" aria-hidden="true">
+          <!--<div class="envelope-letter">
+            <span class="envelope-letter-eyebrow">Tarjeta de Invitación</span>
+            <span class="envelope-letter-title">Primer Día de Baile</span>
+            <span class="envelope-letter-date">08 de enero · 2027</span> 
+          </div>-->
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">
+            <img src="../assets/escudo_san_juan.jpeg" alt="" width="60" height="60" />
+          </div>
+        </div>
+
+        <span class="envelope-cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>Click para ver la invitación</span>
+        </span>
+      </a>
+
+      <!--<a href="../" class="invite-back-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        Ver cronograma completo (07 al 10 de enero)
+      </a>-->
+    </section>
+  </main>
+
+  <script>
+    // Animación breve de apertura del sobre antes de navegar a page1/
+    const openLink = document.getElementById("openInvitationLink");
+    if (openLink) {
+      openLink.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        openLink.classList.add("is-opening");
+        const target = openLink.getAttribute("href");
+        setTimeout(() => {
+          window.location.href = target;
+        }, 280);
+      });
+    }
+  </script>
+</body>
+</html>

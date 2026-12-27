@@ -243,7 +243,7 @@ function downloadCanvasAsPng(canvas, filename) {
   });
 }
 
-export async function exportSingleDayImage(dia, evento, triggerBtn, onNotify = () => {}) {
+export async function exportSingleDayImage(dia, evento, triggerBtn, onNotify = () => {}, assetBase = "") {
   if (!dia) return;
 
   const labelSpan = triggerBtn ? triggerBtn.querySelector("span") : null;
@@ -256,8 +256,8 @@ export async function exportSingleDayImage(dia, evento, triggerBtn, onNotify = (
       await document.fonts.ready;
     }
     const [fondoImg, escudoImg] = await Promise.all([
-      loadCanvasImageSafe("assets/fondo_san_juan.jpeg"),
-      loadCanvasImageSafe("assets/escudo_san_juan.jpeg")
+      loadCanvasImageSafe(`${assetBase}assets/fondo_san_juan.jpeg`),
+      loadCanvasImageSafe(`${assetBase}assets/escudo_san_juan.jpeg`)
     ]);
 
     const W = 1080;
@@ -552,7 +552,7 @@ export async function exportSingleDayImage(dia, evento, triggerBtn, onNotify = (
   }
 }
 
-export async function exportAllDaysImage(dias, evento, triggerBtn, onNotify = () => {}) {
+export async function exportAllDaysImage(dias, evento, triggerBtn, onNotify = () => {}, assetBase = "") {
   if (!dias || !dias.length) return;
 
   const labelSpan = triggerBtn ? triggerBtn.querySelector("span") : null;
@@ -565,8 +565,8 @@ export async function exportAllDaysImage(dias, evento, triggerBtn, onNotify = ()
       await document.fonts.ready;
     }
     const [fondoImg, escudoImg] = await Promise.all([
-      loadCanvasImageSafe("assets/fondo_san_juan.jpeg"),
-      loadCanvasImageSafe("assets/escudo_san_juan.jpeg")
+      loadCanvasImageSafe(`${assetBase}assets/fondo_san_juan.jpeg`),
+      loadCanvasImageSafe(`${assetBase}assets/escudo_san_juan.jpeg`)
     ]);
 
     const W = 1680;

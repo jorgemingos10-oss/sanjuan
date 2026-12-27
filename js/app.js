@@ -1,4 +1,6 @@
 import { exportSingleDayImage, exportAllDaysImage } from "./export-image.js";
+import { setupMusicPlayer } from "./music-player.js";
+import { buildMapsUrl, renderDayPanel } from "./schedule-renderer.js";
 
 const state = {
   evento: null,
@@ -26,13 +28,6 @@ function showToast(msg) {
   toastEl.classList.add("show");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
-}
-
-function buildMapsUrl(lugar) {
-  const query = lugar.toLowerCase().includes("huánuco")
-    ? `${lugar}, Perú`
-    : `${lugar}, Huánuco, Perú`;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
 function renderEventMetadata(evento, dias) {
@@ -85,105 +80,6 @@ function renderLocations(ubicaciones) {
       }
     });
   });
-}
-
-function renderDayPanel(dia, dayIndex) {
-  const actividadesHtml = dia.actividades
-    .map(
-      (item) => `
-      <article class="activity-card">
-        <span class="activity-dot" aria-hidden="true"></span>
-        <div class="activity-top">
-          <span class="time-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-            ${item.hora}
-          </span>
-          <span class="moment-tag ${item.categoria}">${item.etiquetaCategoria}</span>
-        </div>
-        <h4 class="activity-title">${item.actividad}</h4>
-        <div class="activity-location-row">
-          <div class="activity-location">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span><strong>Lugar:</strong> ${item.lugar}</span>
-          </div>
-          <a class="maps-link" href="${buildMapsUrl(item.lugar)}" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Mapa
-          </a>
-        </div>
-      </article>
-    `
-    )
-    .join("");
-
-  return `
-    <section class="day-panel" id="${dia.id}" role="tabpanel" aria-label="${dia.fechaCompleta} - ${dia.titulo}">
-      <div class="day-header-card">
-        <div class="day-header-top">
-          <span class="day-date-pill">${dia.diaSemana} · ${dia.fechaCompleta}</span>
-          <div class="day-header-meta">
-            <span class="day-count-badge">${dia.actividades.length} actividades programadas</span>
-            <button type="button" class="btn-export-day" data-export-day="${dayIndex}" title="Exportar imagen PNG de ${dia.fechaCompleta}">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                <polyline points="21 15 16 10 5 21"></polyline>
-              </svg>
-              <span>Exportar imagen</span>
-            </button>
-          </div>
-        </div>
-        <h3 class="day-main-title">${dia.titulo}</h3>
-
-        <div class="mayordomos-grid" aria-label="Mayordomos del día">
-          <div class="mayordomo-box">
-            <div class="mayordomo-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
-            </div>
-            <div>
-              <div class="mayordomo-label">Mayordomos</div>
-              <div class="mayordomo-role">${dia.mayordomos.comidasTitulo}</div>
-              <div class="mayordomo-detail">${dia.mayordomos.comidasDetalle}</div>
-            </div>
-          </div>
-
-          <div class="mayordomo-box">
-            <div class="mayordomo-icon band-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 18V5l12-2v13"></path>
-                <circle cx="6" cy="18" r="3"></circle>
-                <circle cx="18" cy="16" r="3"></circle>
-              </svg>
-            </div>
-            <div>
-              <div class="mayordomo-label">Mayordomos · Música</div>
-              <div class="mayordomo-role">${dia.mayordomos.bandaTitulo}</div>
-              <div class="mayordomo-detail">${dia.mayordomos.bandaDetalle}</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline" aria-label="Hora y actividad">
-        ${actividadesHtml}
-      </div>
-    </section>
-  `;
 }
 
 function renderTabs() {
@@ -410,187 +306,12 @@ function setupControls() {
   }
 }
 
-function setupMusicPlayer() {
-  const audio = document.getElementById("bgMusic");
-  const player = document.getElementById("musicPlayer");
-  const btnHeader = document.getElementById("btnMusicHeader");
-  const btnHeaderLabel = document.getElementById("btnMusicHeaderLabel");
-  const btnPlay = document.getElementById("btnMusicPlay");
-  const btnMute = document.getElementById("btnMusicMute");
-  const btnCollapse = document.getElementById("btnMusicCollapse");
-  const timeEl = document.getElementById("musicTime");
-  const progressBar = document.getElementById("musicProgress");
-  const progressFill = document.getElementById("musicProgressFill");
-
-  if (!audio || !player) return;
-
-  audio.volume = 0.7;
-  let userPaused = false;
-  let unlockListenersActive = false;
-
-  const formatTime = (secs) => {
-    if (!Number.isFinite(secs) || secs < 0) return "0:00";
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${String(s).padStart(2, "0")}`;
-  };
-
-  function removeUnlockListeners() {
-    if (!unlockListenersActive) return;
-    unlockListenersActive = false;
-    player.classList.remove("is-waiting-autoplay");
-    ["pointerdown", "touchstart", "keydown"].forEach((evt) => {
-      window.removeEventListener(evt, onFirstInteraction, true);
-    });
-  }
-
-  function onFirstInteraction(e) {
-    if (userPaused) {
-      removeUnlockListeners();
-      return;
-    }
-    // Si el primer toque es sobre los propios controles de música, dejar que su manejador actúe
-    if (e.target && e.target.closest && e.target.closest("#btnMusicHeader, #btnMusicPlay, #btnMusicMute, #btnMusicCollapse")) {
-      removeUnlockListeners();
-      return;
-    }
-    audio.play()
-      .then(() => {
-        removeUnlockListeners();
-      })
-      .catch(() => {
-        // Mantener a la espera de un gesto válido (ej. click o toque)
-      });
-  }
-
-  function armAutoplayOnInteraction() {
-    if (unlockListenersActive || userPaused) return;
-    unlockListenersActive = true;
-    player.classList.add("is-waiting-autoplay");
-    ["pointerdown", "touchstart", "keydown"].forEach((evt) => {
-      window.addEventListener(evt, onFirstInteraction, { capture: true, passive: true });
-    });
-  }
-
-  async function tryAutoplay() {
-    if (userPaused) return;
-    try {
-      await audio.play();
-      removeUnlockListeners();
-    } catch {
-      // El navegador bloqueó el autoplay inicial: se activará automáticamente en la primera interacción
-      armAutoplayOnInteraction();
-    }
-  }
-
-  function syncPlayState() {
-    const playing = !audio.paused && !audio.ended;
-    player.classList.toggle("is-playing", playing);
-    if (playing) {
-      removeUnlockListeners();
-    }
-    if (btnPlay) {
-      btnPlay.setAttribute("aria-pressed", String(playing));
-      btnPlay.setAttribute("aria-label", playing ? "Pausar música" : "Reproducir música de los Negritos de Huánuco");
-    }
-    if (btnHeader) {
-      btnHeader.classList.toggle("is-playing", playing);
-      btnHeader.setAttribute("aria-pressed", String(playing));
-      btnHeader.title = playing ? "Pausar música tradicional" : "Reproducir música tradicional";
-    }
-    if (btnHeaderLabel) {
-      btnHeaderLabel.textContent = playing ? "Pausar" : "Música";
-    }
-  }
-
-  async function togglePlay() {
-    removeUnlockListeners();
-    if (audio.paused) {
-      userPaused = false;
-      try {
-        await audio.play();
-        if (player.classList.contains("is-collapsed")) {
-          player.classList.remove("is-collapsed");
-        }
-      } catch (err) {
-        console.error("No se pudo reproducir el audio:", err);
-        showToast("No se pudo reproducir la música.");
-      }
-    } else {
-      userPaused = true;
-      audio.pause();
-    }
-  }
-
-  function updateProgress() {
-    const duration = audio.duration || 0;
-    const current = audio.currentTime || 0;
-    const pct = duration > 0 ? Math.min(100, (current / duration) * 100) : 0;
-    if (progressFill) progressFill.style.width = `${pct}%`;
-    if (progressBar) progressBar.setAttribute("aria-valuenow", String(Math.round(pct)));
-    if (timeEl) timeEl.textContent = `${formatTime(current)} / ${formatTime(duration)}`;
-  }
-
-  if (btnHeader) btnHeader.addEventListener("click", togglePlay);
-  if (btnPlay) btnPlay.addEventListener("click", togglePlay);
-
-  if (btnMute) {
-    btnMute.addEventListener("click", () => {
-      audio.muted = !audio.muted;
-      btnMute.classList.toggle("is-muted", audio.muted);
-      btnMute.setAttribute("aria-pressed", String(audio.muted));
-      btnMute.setAttribute("aria-label", audio.muted ? "Activar sonido" : "Silenciar sonido");
-    });
-  }
-
-  if (btnCollapse) {
-    btnCollapse.addEventListener("click", () => {
-      player.classList.toggle("is-collapsed");
-    });
-  }
-
-  if (progressBar) {
-    const seekAtClientX = (clientX) => {
-      const rect = progressBar.getBoundingClientRect();
-      if (!rect.width || !audio.duration) return;
-      const ratio = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
-      audio.currentTime = ratio * audio.duration;
-      updateProgress();
-    };
-
-    progressBar.addEventListener("click", (e) => seekAtClientX(e.clientX));
-    progressBar.addEventListener("keydown", (e) => {
-      if (!audio.duration) return;
-      if (e.key === "ArrowRight") {
-        audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
-        updateProgress();
-      } else if (e.key === "ArrowLeft") {
-        audio.currentTime = Math.max(0, audio.currentTime - 5);
-        updateProgress();
-      }
-    });
-  }
-
-  audio.addEventListener("play", syncPlayState);
-  audio.addEventListener("pause", syncPlayState);
-  audio.addEventListener("ended", syncPlayState);
-  audio.addEventListener("loadedmetadata", updateProgress);
-  audio.addEventListener("timeupdate", updateProgress);
-  audio.addEventListener("error", () => {
-    showToast("No se encontró el archivo de audio.");
-  });
-
-  syncPlayState();
-  updateProgress();
-  tryAutoplay();
-}
-
 async function init() {
   buildPennants();
   setupLightbox();
   setupShareButton();
   setupControls();
-  setupMusicPlayer();
+  setupMusicPlayer({ onNotify: showToast });
 
   try {
     const response = await fetch("data/cronograma.json", { cache: "no-cache" });
