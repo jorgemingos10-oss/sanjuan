@@ -33,53 +33,46 @@
       "etiqueta": "Día 1",
       "titulo": "Víspera",
       "mayordomos": {
-        "comidasTitulo": "Desayuno, Almuerzo y Cena.",
-        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "comidasTitulo": "Cena.",
+        "comidasDetalle": "Ofrecida por los mayordomos.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Todos los Integrantes"
+        "bandaDetalle": "Ofrecida por la familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos."
       },
       "actividades": [
         {
-          "hora": "07:00 AM.",
-          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
-          "categoria": "gastronomia",
-          "etiquetaCategoria": "Desayuno"
-        },
-        {
-          "hora": "08:30 AM.",
-          "actividad": "Presentación en la casa de los mayordomos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "04:00 PM.",
+          "actividad": "Reunión de encuentro de todos los bailantes.",
+          "lugar": "Jirón Seichi Izumi cuadra 2 - Huánuco",
           "categoria": "protocolo",
-          "etiquetaCategoria": "Presentación"
+          "etiquetaCategoria": "Reunión de encuentro"
         },
         {
-          "hora": "09:00 AM.",
-          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "07:00 PM.",
+          "actividad": "Misa de Honor al niño Jesús en la Iglesia San Pedro.",
+          "lugar": "Iglesia San Pedro - Huánuco",
           "categoria": "devocion",
           "etiquetaCategoria": "Misa de Honor"
         },
         {
-          "hora": "12:30 PM.",
-          "actividad": "Almuerzo en la casa de los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
-          "categoria": "gastronomia",
-          "etiquetaCategoria": "Almuerzo"
-        },
-        {
-          "hora": "03:00 PM.",
-          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "hora": "08:00 PM.",
+          "actividad": "Presentación en la Iglesia San Pedro.",
+          "lugar": "Iglesia San Pedro - Huánuco",
           "categoria": "recorrido",
-          "etiquetaCategoria": "Recorrido"
+          "etiquetaCategoria": "Presentación"
         },
         {
-          "hora": "07:00 PM.",
-          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "hora": "09:00 PM.",
+          "actividad": "Presentación en el barrio San Juan Cuchillo.",
+          "lugar": "Jirón Seichi Izumi cuadra 2 - Huánuco",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "10:00 PM.",
+          "actividad": "Cena ofrecida por los mayordomos.",
+          "lugar": "Jirón Seichi Izumi cuadra 2 - Huánuco",
           "categoria": "gastronomia",
-          "etiquetaCategoria": "Cena · Locreada"
+          "etiquetaCategoria": "Cena"
         }
       ]
     },
