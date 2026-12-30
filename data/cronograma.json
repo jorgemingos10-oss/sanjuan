@@ -62,6 +62,13 @@
         },
         {
           "hora": "09:00 PM.",
+          "actividad": "Presentación de número artístico: baile de marinera, por cortesía de Dulce María Alexa Landeo Soto y Manuel Jesús Manrique Maldonado.",
+          "lugar": "Jirón Seichi Izumi cuadra 2 - Huánuco",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "09:30 PM.",
           "actividad": "Presentación en el barrio San Juan Cuchillo.",
           "lugar": "Jirón Seichi Izumi cuadra 2 - Huánuco",
           "categoria": "recorrido",
