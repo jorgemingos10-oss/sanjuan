@@ -222,52 +222,45 @@
       "titulo": "Gran Despedida",
       "mayordomos": {
         "comidasTitulo": "Desayuno, Almuerzo y Cena.",
-        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "comidasDetalle": "FAMILIA ROJAS BARRUETA, FAMILIA ROJAS MUCHA Y FAMILIA MUCHA QUINTO.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Todos los Integrantes"
+        "bandaDetalle": "FAMILIA ROJAS BARRUETA, FAMILIA ROJAS MUCHA Y FAMILIA MUCHA QUINTO."
       },
       "actividades": [
         {
           "hora": "07:00 AM.",
-          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
+          "actividad": "Desayuno ofrecido por los mayordomos.",
           "lugar": "Jr. Leoncio Prado 246 - Huánuco",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Desayuno"
         },
         {
-          "hora": "08:30 AM.",
-          "actividad": "Presentación en la casa de los mayordomos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
-          "categoria": "protocolo",
-          "etiquetaCategoria": "Presentación"
-        },
-        {
           "hora": "09:00 AM.",
-          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "actividad": "Misa de Honor al niño Jesús en la Iglesia San Cristobal.",
+          "lugar": "Iglesia San Cristobal - Huánuco",
           "categoria": "devocion",
           "etiquetaCategoria": "Misa de Honor"
         },
         {
-          "hora": "12:30 PM.",
-          "actividad": "Almuerzo en la casa de los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "hora": "10:00 AM.",
+          "actividad": "Presentación en la plaza de armas de Huánuco.",
+          "lugar": "Plaza Mayor de Huánuco",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "01:00 PM.",
+          "actividad": "Almuerzo ofrecido por los mayordomos.",
+          "lugar": "Jirón San Martín 741 - Huánuco",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Almuerzo"
         },
         {
-          "hora": "03:00 PM.",
-          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
+          "hora": "07:00 PM.",
+          "actividad": "Baile de Despedida en el Barrio San Juan.",
           "lugar": "Jirón Seichi Izumi cuadra 2",
           "categoria": "recorrido",
-          "etiquetaCategoria": "Recorrido"
-        },
-        {
-          "hora": "07:00 PM.",
-          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
-          "categoria": "gastronomia",
-          "etiquetaCategoria": "Cena · Locreada"
+          "etiquetaCategoria": "Presentación"
         }
       ]
     }
