@@ -36,7 +36,7 @@
         "comidasTitulo": "Cena.",
         "comidasDetalle": "Ofrecida por los mayordomos.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Ofrecida por la familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos."
+        "bandaDetalle": "FAMILIA MINGOS ALCÁNTARA, FAMILIA MINGOS TARAZONA, FAMILIA VERDE MINGOS, FAMILIA VERDE RAMOS."
       },
       "actividades": [
         {
@@ -92,9 +92,9 @@
       "titulo": "Primer Día de Baile",
       "mayordomos": {
         "comidasTitulo": "Desayuno, Almuerzo y Cena.",
-        "comidasDetalle": "Ofrecida por la familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos.",
+        "comidasDetalle": "FAMILIA MINGOS ALCÁNTARA, FAMILIA MINGOS TARAZONA, FAMILIA VERDE MINGOS, FAMILIA VERDE RAMOS.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Mayordomos familia Mingos Alcántara, Mingos Tarazona, Verde Mingos, Verde Ramos."
+        "bandaDetalle": "FAMILIA MINGOS ALCÁNTARA, FAMILIA MINGOS TARAZONA, FAMILIA VERDE MINGOS, FAMILIA VERDE RAMOS."
       },
       "actividades": [
         {
@@ -164,52 +164,52 @@
       "titulo": "Segundo Día de Baile",
       "mayordomos": {
         "comidasTitulo": "Desayuno, Almuerzo y Cena.",
-        "comidasDetalle": "Ofrecida por la familia Barrueta Matos.",
+        "comidasDetalle": "FAMILIA RAMIRÉZ ALVARADO.",
         "bandaTitulo": "Banda.",
-        "bandaDetalle": "Todos los Integrantes"
+        "bandaDetalle": "FAMILIA RAMIRÉZ ALVARADO."
       },
       "actividades": [
         {
-          "hora": "07:00 AM.",
-          "actividad": "Desayuno ofrecido por la familia Barrueta Matos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "hora": "07:30 AM.",
+          "actividad": "Desayuno ofrecido por los mayordomos.",
+          "lugar": "Mal. Alomia Robles 751 - Huánuco",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Desayuno"
         },
         {
-          "hora": "08:30 AM.",
-          "actividad": "Presentación en la casa de los mayordomos",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
-          "categoria": "protocolo",
-          "etiquetaCategoria": "Presentación"
-        },
-        {
           "hora": "09:00 AM.",
-          "actividad": "Misa de Honor al niño Jesús en la capilla Comboni ofrecida por los mayordomos.",
-          "lugar": "Jr. Leoncio Prado 246 - Huánuco",
+          "actividad": "Misa de Honor al niño Jesús en la Capilla Cruz Blanca.",
+          "lugar": "Capilla Cruz Blanca - Huánuco",
           "categoria": "devocion",
           "etiquetaCategoria": "Misa de Honor"
         },
         {
-          "hora": "12:30 PM.",
-          "actividad": "Almuerzo en la casa de los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "hora": "10:00 AM.",
+          "actividad": "Adoración al niño Jesús en el frontis de la iglesia.",
+          "lugar": "Capilla Cruz Blanca - Huánuco",
+          "categoria": "recorrido",
+          "etiquetaCategoria": "Presentación"
+        },
+        {
+          "hora": "12:00 PM.",
+          "actividad": "Almuerzo ofrecido por los mayordomos.",
+          "lugar": "Cancha Sintética El Nacional - Huánuco",
           "categoria": "gastronomia",
           "etiquetaCategoria": "Almuerzo"
         },
         {
           "hora": "03:00 PM.",
-          "actividad": "Visita al barrio de San Juan Cuchillo Jirón Seichi Izumi cuadra 2",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "actividad": "Recepción baile y números artísticos ofrecido por los mayordomos.",
+          "lugar": "Cancha Sintética El Nacional - Huánuco",
           "categoria": "recorrido",
-          "etiquetaCategoria": "Recorrido"
+          "etiquetaCategoria": "Presentación"
         },
         {
           "hora": "07:00 PM.",
-          "actividad": "Cena con la tradicional locreada ofrecida por los mayordomos.",
-          "lugar": "Jirón Seichi Izumi cuadra 2",
+          "actividad": "Cambio de Trucay y entrega de fiesta en la casa de los mayordomos.",
+          "lugar": "Cancha Sintética El Nacional - Huánuco",
           "categoria": "gastronomia",
-          "etiquetaCategoria": "Cena · Locreada"
+          "etiquetaCategoria": "Trucay"
         }
       ]
     },
